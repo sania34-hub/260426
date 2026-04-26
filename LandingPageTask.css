@@ -1,0 +1,204 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #103A57, #307B8E, #A9D3C5);
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 10px;
+    margin: 20px auto;
+    width: 90%;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font: bold;
+}
+
+nav h2 {
+    margin: 5px 0;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: block;
+    margin: 5px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* efek naik */
+nav ul li a:hover {
+    background: #366B2B;
+    transform: translateY(-5px);
+}
+
+/* SECTION */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    color: white ;
+}
+
+.home-image {
+    width: 250px;
+    border-radius: 20px;
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* DESTINASI */
+.destinasi-container {
+    display: flex;
+    flex-direction: column; /* HP = ke bawah */
+    align-items: center;
+    gap: 20px;
+}
+
+.destinasi-item {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 20px;
+    width: 90%;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+/* efek naik */
+.destinasi-item:hover {
+    transform: translateY(-10px);
+}
+
+/* gambar biar ada frame */
+.destinasi-item img {
+    width: 100%;
+    border-radius: 15px;
+    background: #CEE5D6;
+    padding: 5px;
+}
+
+/* KONTAK */
+.kontak-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.kontak-info,
+.kontak-form {
+    width: 90%;
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* FORM */
+.kontak-form input,
+.kontak-form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.kontak-form button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #366B2B;
+    color: white;
+    cursor: pointer;
+}
+
+/* efek tombol */
+.kontak-form button:hover {
+    transform: translateY(-3px);
+    background: #2c5a23;
+}
+
+@media screen and (max-width: 250px) {
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+@media screen and (min-width: 768px) {
+
+    nav ul li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+
+    .home-image {
+        width: 350px;
+    }
+
+    .destinasi-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .destinasi-item {
+        width: 250px;
+    }
+
+    .kontak-container {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .kontak-info,
+    .kontak-form {
+        width: 300px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .home {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    .home-image {
+        width: 450px;
+    }
+
+    nav {
+        width: 60%;
+    }
+}
